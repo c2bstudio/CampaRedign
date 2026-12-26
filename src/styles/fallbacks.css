@@ -1,0 +1,13 @@
+/* Reduced motion: no pinning, no swinging cards, everything readable in place */
+.still { scroll-behavior: auto; }
+.still .drop { height: auto; margin: 0; padding: 14vh var(--gut) 40svh; }
+.still .drop .stage { position: static; height: auto; }
+.still .drop h2 { position: static; margin: 0 auto 40px; }
+.still .cards { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+.still .cards li { position: static; visibility: visible; }
+.still .loader { transition: none; }
+.still * { transition: none !important; }
+.flat [data-flavour=cola] .hero { background: url(/images/poster.webp) center / cover; } /* the picture is a cola can */
+.flat .stage { overflow: visible; } .flat .drop { padding-bottom: 14vh; } .flat .buy { gap: 48px; min-height: 0; padding-bottom: 80px; }
+.flat .drop { color: var(--ink); } .flat .cards li { color: var(--ice-ink); background: #fff; }
+@media (forced-colors: active) { #world { display: none; } }
