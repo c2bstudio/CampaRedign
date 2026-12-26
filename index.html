@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Campa, a website concept by C2B Studio</title>
+  <meta name="description" content="An unofficial website concept for Campa by C2B Studio. Not affiliated with Campa or its owner." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#4b2286" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body data-flavour="cola">
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="world" aria-hidden="true"></canvas>
+
+  <div class="loader" id="loader" hidden role="status">
+    <p>Pulling a cold one from the ice</p>
+    <div class="loader-bar"><i id="loader-fill"></i></div>
+  </div>
+
+  <header class="top">
+    <a class="brand" href="#main" aria-label="Campa concept, back to top"><img src="/images/logo.svg" alt="" width="112" height="66" /></a>
+    <nav aria-label="Main">
+      <a href="#flavours">Flavours</a>
+      <a href="#story">Story</a>
+      <a href="#buy"><span class="wide">Where to&nbsp;</span>buy</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="flavours" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">The great Indian taste is back.</h1>
+        <div class="flavour-copy" aria-live="polite">
+          <h2 id="flavour-name">Cola</h2>
+          <p id="flavour-line">The purple one. Dark, bold and served ice cold.</p>
+          <p id="flavour-sizes" class="sizes">185 ml can and 2 litre bottle</p>
+        </div>
+      </div>
+      <button class="arrow prev" type="button" aria-label="Previous flavour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="arrow next" type="button" aria-label="Next flavour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="picker" role="group" aria-label="Choose a flavour"></div>
+    </section>
+
+    <section class="drop" id="drop" aria-labelledby="drop-title">
+      <div class="stage">
+        <h2 id="drop-title">One for the walk. One for the table.</h2>
+        <ul class="cards">
+          <li><h3>185 ml can</h3><p>Fits one hand and one break. Listed from ₹20.</p>
+            <svg viewBox="0 0 120 90" aria-hidden="true"><path class="a" d="M46 14h28l6 9v50l-6 7H46l-6-7V23z"/><path class="b" d="M40 44c14-10 26 8 40-3v18c-14 10-26-8-40 3z"/><path class="l" d="M46 14h28M40 23h40M52 9h16"/></svg></li>
+          <li><h3>2 litre bottle</h3><p>For the whole table and second helpings. Listed at ₹80.</p>
+            <svg viewBox="0 0 120 90" aria-hidden="true"><path class="a" d="M54 8h12v12c0 6 12 9 12 20v36l-5 6H47l-5-6V40c0-11 12-14 12-20z"/><path class="b" d="M42 46h36v18H42z"/><path class="l" d="M53 8h14M53 14h14"/></svg></li>
+          <li><h3>Campa Cricket</h3><p>The match-day one, with electrolytes. 500 ml bottle, listed at ₹30.</p>
+            <svg viewBox="0 0 120 90" aria-hidden="true"><path class="a" d="M55 8h10v9c0 5 9 8 9 17l-3 14 3 14v14l-4 6H50l-4-6V62l3-14-3-14c0-9 9-12 9-17z"/><path class="b" d="M46 34h28l-3 14H49z"/><path class="l" d="M54 8h12M54 13h12"/><circle class="b" cx="96" cy="72" r="10"/><path class="l" d="M90 65c4 4 4 10 0 14"/></svg></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="story-body">
+        <h2 id="story-title">Born when the big colas left.</h2>
+        <ol>
+          <li><b>1949</b><p>Pure Drinks brings Coca-Cola to India and bottles it for decades.</p></li>
+          <li><b>1970s</b><p>Foreign colas leave the market. Pure Drinks makes its own and calls it Campa Cola.</p></li>
+          <li><b>2022</b><p>Reliance buys the brand after its long quiet spell.</p></li>
+          <li><b>2023</b><p>Campa returns in March with cola, orange and lemon.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="buy" id="buy" aria-labelledby="buy-title">
+      <h2 id="buy-title">Take all five home.</h2>
+      <div class="buy-foot">
+        <div>
+          <p>BigBasket lists Campa cans and bottles. Stock depends on your area.</p>
+          <a class="btn" href="https://www.bigbasket.com/pb/campa/" target="_blank" rel="noopener noreferrer">See Campa on BigBasket</a>
+        </div>
+        <form id="stock" novalidate>
+          <label for="shop">Run a shop? Ask to stock Campa</label>
+          <div class="row">
+            <input id="shop" name="shop" type="email" autocomplete="email" maxlength="254" placeholder="you@yourshop.in" aria-describedby="shop-note" required />
+            <button class="btn" type="submit">Ask to stock</button>
+          </div>
+          <p id="shop-note" role="status">Demo form. Nothing you type is sent or saved.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Unofficial concept by C2B Studio.</strong> Not affiliated with or endorsed by Campa or Reliance Consumer Products. The Campa name, logo and can designs belong to their owner and are redrawn here only for a private pitch.</p>
+    <p>History from <a href="https://en.wikipedia.org/wiki/Campa_Cola" target="_blank" rel="noopener noreferrer">Wikipedia</a>. Range from <a href="https://campabeverages.com/" target="_blank" rel="noopener noreferrer">campabeverages.com</a>. Sizes and prices from <a href="https://www.bigbasket.com/pb/campa/" target="_blank" rel="noopener noreferrer">BigBasket</a> listings, December 2026.</p>
+  </footer>
+  <p class="concept-tag">Unofficial concept by C2B Studio, not affiliated with Campa</p>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
